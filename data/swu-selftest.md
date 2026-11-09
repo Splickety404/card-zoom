@@ -1,22 +1,22 @@
 ## Picture index: swu
 
-6238 artworks, 0.5 MB. Chosen colour weight 3, max distance 61.1.
+6238 artworks, 0.5 MB. Chosen colour weight 3, max distance 61.5.
 
 ### Top-1 accuracy on degraded cards (by card height in px)
 
 | height | n | w=0.25 | w=0.5 | w=1 | w=1.5 | w=2 | w=3 | dist p50 / p95 (hits, chosen w) | margin p10 |
 |---|---|---|---|---|---|---|---|---|---|
-| 32 | 669 | 80.0% | 85.9% | 91.0% | 93.4% | 94.0% | 94.3% | 45.0 / 64.1 | 6.0 |
-| 48 | 669 | 82.5% | 88.0% | 91.8% | 92.8% | 93.1% | 93.7% | 44.0 / 62.5 | 6.4 |
-| 72 | 669 | 83.3% | 88.5% | 91.3% | 93.3% | 93.6% | 94.0% | 42.4 / 59.6 | 7.1 |
-| 120 | 669 | 88.9% | 92.2% | 94.8% | 95.5% | 96.7% | 96.7% | 37.2 / 53.6 | 7.0 |
+| 32 | 662 | 85.5% | 91.2% | 93.5% | 95.5% | 96.1% | 96.4% | 44.4 / 64.1 | 8.3 |
+| 48 | 662 | 83.4% | 90.8% | 94.0% | 95.5% | 95.6% | 95.6% | 43.0 / 62.0 | 9.5 |
+| 72 | 662 | 86.3% | 91.2% | 94.7% | 95.6% | 95.9% | 96.5% | 41.6 / 60.8 | 8.1 |
+| 120 | 662 | 91.8% | 94.6% | 97.4% | 97.7% | 98.2% | 98.3% | 36.7 / 53.8 | 9.0 |
 
-Non-card crops, best distance (chosen w): p05 69.5, p50 94.6, p90 106.4
+Non-card crops, best distance (chosen w): p05 72.7, p50 93.4, p90 104.7
 
 ### Learned embedding
 
-Top-1 by card height: 32px 96.6%, 48px 100.0%, 72px 100.0%, 120px 100.0%.
-Correct matches' similarity p05 0.737, p50 0.865; lead p10 0.133. Non-cards' best similarity p50 0.497, p99 0.691.
-Accepted (similarity ≥ 0.691, lead ≥ 0.02) and correct: 32px 59.8%, 48px 97.5%, 72px 99.6%, 120px 100.0%
+Top-1 by card height: 32px 97.0%, 48px 100.0%, 72px 100.0%, 120px 100.0%.
+Correct matches' similarity p05 0.743, p50 0.868; lead p10 0.138. Non-cards' best similarity p50 0.496, p99 0.665.
+Accepted (similarity ≥ 0.665, lead ≥ 0.02) and correct: 32px 70.8%, 48px 98.5%, 72px 99.8%, 120px 100.0%
 
-Share of cards identified correctly *and* under the cut-off: 32px 86.5%, 48px 88.0%, 72px 90.6%, 120px 96.1%
+Share of cards identified correctly *and* under the cut-off: 32px 88.4%, 48px 90.6%, 72px 92.3%, 120px 97.3%
