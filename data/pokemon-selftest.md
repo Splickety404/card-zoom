@@ -1,22 +1,22 @@
 ## Picture index: pokemon
 
-20724 artworks, 1.5 MB. Chosen colour weight 2, max distance 47.1.
+20724 artworks, 1.5 MB. Chosen colour weight 2, max distance 47.2.
 
 ### Top-1 accuracy on degraded cards (by card height in px)
 
 | height | n | w=0.25 | w=0.5 | w=1 | w=1.5 | w=2 | w=3 | dist p50 / p95 (hits, chosen w) | margin p10 |
 |---|---|---|---|---|---|---|---|---|---|
-| 32 | 798 | 91.4% | 97.0% | 99.0% | 99.1% | 99.2% | 99.1% | 37.9 / 51.5 | 11.8 |
-| 48 | 798 | 94.4% | 98.9% | 99.7% | 99.7% | 99.7% | 99.7% | 35.5 / 48.4 | 15.2 |
-| 72 | 798 | 96.5% | 99.4% | 99.9% | 99.9% | 99.9% | 99.9% | 34.1 / 46.0 | 16.9 |
-| 120 | 798 | 98.5% | 99.7% | 99.9% | 99.9% | 99.9% | 99.9% | 30.1 / 41.5 | 19.9 |
+| 32 | 796 | 91.5% | 97.7% | 99.6% | 99.7% | 99.7% | 99.7% | 38.1 / 50.3 | 11.7 |
+| 48 | 796 | 95.6% | 99.1% | 99.7% | 99.7% | 99.9% | 99.9% | 35.4 / 48.7 | 15.0 |
+| 72 | 796 | 97.0% | 99.7% | 99.9% | 100.0% | 100.0% | 100.0% | 33.7 / 45.3 | 17.9 |
+| 120 | 796 | 98.9% | 100.0% | 100.0% | 100.0% | 100.0% | 99.9% | 30.1 / 41.9 | 21.5 |
 
-Non-card crops, best distance (chosen w): p05 49.7, p50 67.8, p90 77.8
+Non-card crops, best distance (chosen w): p05 47.2, p50 67.2, p90 76.0
 
 ### Learned embedding
 
-Top-1 by card height: 32px 91.5%, 48px 99.4%, 72px 100.0%, 120px 100.0%.
-Correct matches' similarity p05 0.733, p50 0.852; lead p10 0.108. Non-cards' best similarity p50 0.492, p99 0.649.
-Accepted (similarity ≥ 0.649, lead ≥ 0.02) and correct: 32px 74.8%, 48px 97.6%, 72px 100.0%, 120px 100.0%
+Top-1 by card height: 32px 90.1%, 48px 99.1%, 72px 99.9%, 120px 100.0%.
+Correct matches' similarity p05 0.732, p50 0.849; lead p10 0.107. Non-cards' best similarity p50 0.503, p99 0.647.
+Accepted (similarity ≥ 0.647, lead ≥ 0.02) and correct: 32px 72.2%, 48px 97.7%, 72px 99.9%, 120px 99.9%
 
-Share of cards identified correctly *and* under the cut-off: 32px 88.0%, 48px 93.6%, 72px 96.1%, 120px 98.6%
+Share of cards identified correctly *and* under the cut-off: 32px 89.6%, 48px 92.8%, 72px 96.7%, 120px 98.4%
